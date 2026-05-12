@@ -1,0 +1,10 @@
+# Copia este archivo en la carpeta backend con el nombre:
+#   application-local.properties
+# Ese archivo está en .gitignore y no se sube a GitHub.
+#
+# Aquí pones la contraseña de MySQL (y cualquier otro valor solo para tu PC).
+
+spring.datasource.password=TU_CONTRASENA
+
+# Si antes usabas otra base de datos y quieres seguir usándola, descomenta y ajusta:
+# spring.datasource.url=jdbc:mysql://localhost:3306/NOMBRE_ANTIGUO?createDatabaseIfNotExist=true&serverTimezone=UTC

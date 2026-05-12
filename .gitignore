@@ -1,0 +1,6 @@
+# IDE (raíz del proyecto)
+.idea/
+*.iml
+
+# Artefactos
+*.zip
